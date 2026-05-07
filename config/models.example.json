@@ -1,0 +1,14 @@
+{
+  "gpt53": {
+    "provider": "openai",
+    "url": "https://example.com/v1/chat/completions",
+    "model": "gpt-5.3-chat",
+    "key": "YOUR_API_KEY"
+  },
+  "claude-sonnet": {
+    "provider": "openai",
+    "url": "https://example.com/v1/chat/completions",
+    "model": "claude-sonnet-4-6",
+    "key": "YOUR_API_KEY"
+  }
+}
